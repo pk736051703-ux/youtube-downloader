@@ -1,0 +1,29 @@
+# Pliki tymczasowe Pythona
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Środowisko wirtualne
+venv/
+env/
+ENV/
+
+# Dystrybucja/pakowanie
+dist/
+build/
+*.egg-info/
+
+# Pliki IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Pliki systemowe
+.DS_Store
+Thumbs.db
+
+# Pliki pobrane
+Pobrane MP4/
+Pobrane WAV/
+Pobrane AAC/
